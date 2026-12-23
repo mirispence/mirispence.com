@@ -122,6 +122,7 @@ const heroImage = computed(
                         :key="artwork.id"
                         :artwork="artwork"
                         :reload-only="['featuredArtworks']"
+                        link-to-artwork
                     />
                 </div>
             </div>
