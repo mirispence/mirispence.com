@@ -1,7 +1,7 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../../../../wayfinder'
 /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
 export const index = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -16,7 +16,7 @@ index.definition = {
 
 /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
 index.url = (options?: RouteQueryOptions) => {
@@ -25,7 +25,7 @@ index.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
 index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -34,7 +34,7 @@ index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 })
 /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
 index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -44,7 +44,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
     /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
     const indexForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -54,7 +54,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
             /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
         indexForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -63,7 +63,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
         })
             /**
 * @see \App\Http\Controllers\Public\GalleryController::index
- * @see app/Http/Controllers/Public/GalleryController.php:14
+ * @see app/Http/Controllers/Public/GalleryController.php:16
  * @route '/art'
  */
         indexForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -79,7 +79,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
     index.form = indexForm
 /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
 export const show = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -94,7 +94,7 @@ show.definition = {
 
 /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
 show.url = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions) => {
@@ -127,7 +127,7 @@ show.url = (args: { gallery: string | { slug: string } } | [gallery: string | { 
 
 /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
 show.get = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -136,7 +136,7 @@ show.get = (args: { gallery: string | { slug: string } } | [gallery: string | { 
 })
 /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
 show.head = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -146,7 +146,7 @@ show.head = (args: { gallery: string | { slug: string } } | [gallery: string | {
 
     /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
     const showForm = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -156,7 +156,7 @@ show.head = (args: { gallery: string | { slug: string } } | [gallery: string | {
 
             /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
         showForm.get = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -165,7 +165,7 @@ show.head = (args: { gallery: string | { slug: string } } | [gallery: string | {
         })
             /**
 * @see \App\Http\Controllers\Public\GalleryController::show
- * @see app/Http/Controllers/Public/GalleryController.php:27
+ * @see app/Http/Controllers/Public/GalleryController.php:39
  * @route '/art/{gallery}'
  */
         showForm.head = (args: { gallery: string | { slug: string } } | [gallery: string | { slug: string } ] | string | { slug: string }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({

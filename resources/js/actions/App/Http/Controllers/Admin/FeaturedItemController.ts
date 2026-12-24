@@ -1,7 +1,7 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../../../../wayfinder'
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
 export const index = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -16,7 +16,7 @@ index.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
 index.url = (options?: RouteQueryOptions) => {
@@ -25,7 +25,7 @@ index.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
 index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -34,7 +34,7 @@ index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 })
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
 index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -44,7 +44,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
     const indexForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -54,7 +54,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
         indexForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -63,7 +63,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
         })
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::index
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:16
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:21
  * @route '/admin/featured-items'
  */
         indexForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -79,7 +79,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
     index.form = indexForm
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
 export const create = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -94,7 +94,7 @@ create.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
 create.url = (options?: RouteQueryOptions) => {
@@ -103,7 +103,7 @@ create.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
 create.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -112,7 +112,7 @@ create.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 })
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
 create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -122,7 +122,7 @@ create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
     const createForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -132,7 +132,7 @@ create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
         createForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -141,7 +141,7 @@ create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
         })
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::create
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:28
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:33
  * @route '/admin/featured-items/create'
  */
         createForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -157,7 +157,7 @@ create.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
     create.form = createForm
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::store
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:38
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:43
  * @route '/admin/featured-items'
  */
 export const store = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -172,7 +172,7 @@ store.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::store
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:38
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:43
  * @route '/admin/featured-items'
  */
 store.url = (options?: RouteQueryOptions) => {
@@ -181,7 +181,7 @@ store.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::store
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:38
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:43
  * @route '/admin/featured-items'
  */
 store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -191,7 +191,7 @@ store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::store
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:38
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:43
  * @route '/admin/featured-items'
  */
     const storeForm = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -201,7 +201,7 @@ store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::store
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:38
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:43
  * @route '/admin/featured-items'
  */
         storeForm.post = (options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -212,7 +212,7 @@ store.post = (options?: RouteQueryOptions): RouteDefinition<'post'> => ({
     store.form = storeForm
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
 export const show = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -227,7 +227,7 @@ show.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
 show.url = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -260,7 +260,7 @@ show.url = (args: { featured_item: number | { id: number } } | [featured_item: n
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
 show.get = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -269,7 +269,7 @@ show.get = (args: { featured_item: number | { id: number } } | [featured_item: n
 })
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
 show.head = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -279,7 +279,7 @@ show.head = (args: { featured_item: number | { id: number } } | [featured_item: 
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
     const showForm = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -289,7 +289,7 @@ show.head = (args: { featured_item: number | { id: number } } | [featured_item: 
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
         showForm.get = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -298,7 +298,7 @@ show.head = (args: { featured_item: number | { id: number } } | [featured_item: 
         })
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::show
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:48
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
  * @route '/admin/featured-items/{featured_item}'
  */
         showForm.head = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -314,7 +314,7 @@ show.head = (args: { featured_item: number | { id: number } } | [featured_item: 
     show.form = showForm
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
 export const edit = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -329,7 +329,7 @@ edit.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
 edit.url = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -362,7 +362,7 @@ edit.url = (args: { featured_item: number | { id: number } } | [featured_item: n
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
 edit.get = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -371,7 +371,7 @@ edit.get = (args: { featured_item: number | { id: number } } | [featured_item: n
 })
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
 edit.head = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -381,7 +381,7 @@ edit.head = (args: { featured_item: number | { id: number } } | [featured_item: 
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
     const editForm = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -391,7 +391,7 @@ edit.head = (args: { featured_item: number | { id: number } } | [featured_item: 
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
         editForm.get = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -400,7 +400,7 @@ edit.head = (args: { featured_item: number | { id: number } } | [featured_item: 
         })
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::edit
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:53
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:58
  * @route '/admin/featured-items/{featured_item}/edit'
  */
         editForm.head = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -416,7 +416,7 @@ edit.head = (args: { featured_item: number | { id: number } } | [featured_item: 
     edit.form = editForm
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
 export const update = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -431,7 +431,7 @@ update.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
 update.url = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -464,7 +464,7 @@ update.url = (args: { featured_item: number | { id: number } } | [featured_item:
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
 update.put = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -473,7 +473,7 @@ update.put = (args: { featured_item: number | { id: number } } | [featured_item:
 })
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
 update.patch = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'patch'> => ({
@@ -483,7 +483,7 @@ update.patch = (args: { featured_item: number | { id: number } } | [featured_ite
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
     const updateForm = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -498,7 +498,7 @@ update.patch = (args: { featured_item: number | { id: number } } | [featured_ite
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
         updateForm.put = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -512,7 +512,7 @@ update.patch = (args: { featured_item: number | { id: number } } | [featured_ite
         })
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::update
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:64
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:69
  * @route '/admin/featured-items/{featured_item}'
  */
         updateForm.patch = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -528,7 +528,7 @@ update.patch = (args: { featured_item: number | { id: number } } | [featured_ite
     update.form = updateForm
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::destroy
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:74
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:79
  * @route '/admin/featured-items/{featured_item}'
  */
 export const destroy = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -543,7 +543,7 @@ destroy.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::destroy
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:74
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:79
  * @route '/admin/featured-items/{featured_item}'
  */
 destroy.url = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -576,7 +576,7 @@ destroy.url = (args: { featured_item: number | { id: number } } | [featured_item
 
 /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::destroy
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:74
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:79
  * @route '/admin/featured-items/{featured_item}'
  */
 destroy.delete = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -586,7 +586,7 @@ destroy.delete = (args: { featured_item: number | { id: number } } | [featured_i
 
     /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::destroy
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:74
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:79
  * @route '/admin/featured-items/{featured_item}'
  */
     const destroyForm = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -601,7 +601,7 @@ destroy.delete = (args: { featured_item: number | { id: number } } | [featured_i
 
             /**
 * @see \App\Http\Controllers\Admin\FeaturedItemController::destroy
- * @see app/Http/Controllers/Admin/FeaturedItemController.php:74
+ * @see app/Http/Controllers/Admin/FeaturedItemController.php:79
  * @route '/admin/featured-items/{featured_item}'
  */
         destroyForm.delete = (args: { featured_item: number | { id: number } } | [featured_item: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({

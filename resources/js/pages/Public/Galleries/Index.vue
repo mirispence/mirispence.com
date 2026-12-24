@@ -1,17 +1,29 @@
 <script setup lang="ts">
 import { index as artworkIndex } from '@/actions/App/Http/Controllers/Public/ArtworkController';
 import { show as galleryShow } from '@/actions/App/Http/Controllers/Public/GalleryController';
+import ArtCard from '@/components/ArtCard.vue';
+import ArtLightbox from '@/components/ArtLightbox.vue';
 import PublicPagination from '@/components/PublicPagination.vue';
 import { copy } from '@/content/copy';
 import PublicLayout from '@/Layouts/PublicLayout.vue';
+import type { PublicArtwork } from '@/types/publicArtwork';
 import { Link } from '@inertiajs/vue3';
+import { ref } from 'vue';
 
 defineProps<{
     galleries: {
         data: Array<any>;
         meta: any;
     };
+    /** Published artwork in no published Gallery, paginated on `artworks_page`. */
+    otherArtworks: {
+        data: PublicArtwork[];
+        meta: any;
+    };
 }>();
+
+// As on /artwork: prev/next can land on a withheld artwork; ArtLightbox gates it.
+const lightboxIndex = ref<number | null>(null);
 </script>
 
 <template>
@@ -75,7 +87,46 @@ defineProps<{
                 </Link>
             </div>
 
-            <PublicPagination :links="galleries.meta.links" />
+            <PublicPagination
+                :links="galleries.meta.links"
+                label="Gallery pages"
+            />
+
+            <section
+                v-if="otherArtworks.data.length > 0"
+                class="mt-24"
+                aria-labelledby="other-artwork-heading"
+            >
+                <h2
+                    id="other-artwork-heading"
+                    class="font-display text-3xl tracking-tight text-foreground sm:text-4xl"
+                >
+                    {{ copy.galleries.otherArtworkHeading }}
+                </h2>
+
+                <div
+                    class="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
+                >
+                    <ArtCard
+                        v-for="(artwork, index) in otherArtworks.data"
+                        :key="artwork.id"
+                        :artwork="artwork"
+                        :reload-only="['otherArtworks']"
+                        @click-image="lightboxIndex = index"
+                    />
+                </div>
+
+                <PublicPagination
+                    :links="otherArtworks.meta.links"
+                    label="Artwork pages"
+                />
+            </section>
         </div>
+
+        <ArtLightbox
+            v-model:index="lightboxIndex"
+            :artworks="otherArtworks.data"
+            :reload-only="['otherArtworks']"
+        />
     </PublicLayout>
 </template>

@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
 use App\Http\Resources\PublicArtworkResource;
+use App\Models\Artwork;
 use App\Models\Gallery;
 use App\Support\Seo\SeoBuilder;
 use Illuminate\Http\Resources\Json\JsonResource;
@@ -22,7 +23,16 @@ class GalleryController extends Controller
                 ->withPublicCover()
                 ->withCount(['artworks as published_artworks_count' => fn ($query) => $query->published()])
                 ->orderBy('sort_order')
-                ->paginate(6)),
+                ->paginate(6)
+                ->withQueryString()),
+            // Published artwork no published Gallery shows, so /art isn't limited to the Galleries.
+            'otherArtworks' => PublicArtworkResource::collection(Artwork::published()
+                ->without('media')
+                // Matches Gallery::scopePublished().
+                ->whereDoesntHaveRelation('galleries', 'publish_status', 'published')
+                ->latest('created_on')
+                ->paginate(6, pageName: 'artworks_page')
+                ->withQueryString()),
         ]);
     }
 
