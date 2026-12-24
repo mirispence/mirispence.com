@@ -24,6 +24,9 @@ defineProps<{
 
 // As on /artwork: prev/next can land on a withheld artwork; ArtLightbox gates it.
 const lightboxIndex = ref<number | null>(null);
+
+// "Show all this session" also unblocks flagged gallery covers, so reload both.
+const otherArtworksReload = ['otherArtworks', 'galleries'];
 </script>
 
 <template>
@@ -111,7 +114,7 @@ const lightboxIndex = ref<number | null>(null);
                         v-for="(artwork, index) in otherArtworks.data"
                         :key="artwork.id"
                         :artwork="artwork"
-                        :reload-only="['otherArtworks']"
+                        :reload-only="otherArtworksReload"
                         @click-image="lightboxIndex = index"
                     />
                 </div>
@@ -126,7 +129,7 @@ const lightboxIndex = ref<number | null>(null);
         <ArtLightbox
             v-model:index="lightboxIndex"
             :artworks="otherArtworks.data"
-            :reload-only="['otherArtworks']"
+            :reload-only="otherArtworksReload"
         />
     </PublicLayout>
 </template>
