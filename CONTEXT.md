@@ -101,7 +101,7 @@ Public art routes (ADR-0005; no redirects from the old `/art/{artwork}` and `/ga
 
 | URL | Route name | Controller | Page |
 | --- | --- | --- | --- |
-| `/art` | `art.index` | `Public\GalleryController@index` | `Public/Galleries/Index` (Gallery list, links to `/artwork`) |
+| `/art` | `art.index` | `Public\GalleryController@index` | `Public/Galleries/Index` (Gallery list on `?page=`, links to `/artwork`; below it "More artwork": published Artwork in no published Gallery, newest first, on `?artworks_page=`, hidden when empty) |
 | `/art/{gallery:slug}` | `art.gallery` | `Public\GalleryController@show` | `Public/Galleries/Show` (back link to `/art`) |
 | `/artwork` | `artwork.index` | `Public\ArtworkController@index` | `Public/Artwork/Index` (every published Artwork; `?tag=` only, an unknown tag gives an empty list; props `filters`, `activeTag`) |
 | `/artwork/{artwork:slug}` | `artwork.show` | `Public\ArtworkController@show` | `Public/Artwork/Show` (canonical Artwork page; `artwork.galleries` lists only published Galleries; tag chips link to `/artwork?tag=`) |

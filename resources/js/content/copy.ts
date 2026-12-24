@@ -31,6 +31,8 @@ export interface PublicCopy {
     galleries: {
         heading: string;
         intro: string;
+        /** /art list of artwork in no published Gallery. */
+        otherArtworkHeading: string;
     };
     gallery: {
         emptyHeading: string;
@@ -117,6 +119,7 @@ export const copy: PublicCopy = {
     galleries: {
         heading: 'Galleries',
         intro: 'Curated sets of themed illustrations and studies.',
+        otherArtworkHeading: 'More artwork',
     },
     gallery: {
         emptyHeading: 'No artworks yet',

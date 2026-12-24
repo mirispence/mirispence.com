@@ -1,18 +1,23 @@
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 
-defineProps<{
-    links: Array<{
-        url: string | null;
-        label: string;
-        active: boolean;
-    }>;
-}>();
+withDefaults(
+    defineProps<{
+        links: Array<{
+            url: string | null;
+            label: string;
+            active: boolean;
+        }>;
+        /** Names the nav landmark; give each one a distinct name when a page has two. */
+        label?: string;
+    }>(),
+    { label: 'Pagination' },
+);
 </script>
 
 <template>
     <div v-if="links.length > 3" class="mt-20 flex items-center justify-center">
-        <nav class="flex items-center gap-2" aria-label="Pagination">
+        <nav class="flex items-center gap-2" :aria-label="label">
             <template v-for="link in links" :key="link.label">
                 <Link
                     v-if="link.url"
