@@ -9,9 +9,16 @@ defineProps<{
     /** Page props to reload after the visitor reveals this artwork. */
     reloadOnly?: string[];
     /**
+     * Makes the image a link to the artwork's page (as on the home page's
+     * Featured Art) instead of a lightbox button. Takes precedence over
+     * `@click-image`.
+     */
+    linkToArtwork?: boolean;
+    /**
      * `@click-image`: the image opens the lightbox. Declared as a prop (not an
      * emit) so the card renders the image button only when a page listens;
-     * otherwise it would be a tab stop that does nothing.
+     * otherwise it would be a tab stop that does nothing. With neither this
+     * nor `linkToArtwork`, the image has no tab stop.
      */
     onClickImage?: () => void;
 }>();
@@ -28,9 +35,16 @@ defineProps<{
                 withheld-class="h-full w-full"
                 frame-class="h-full w-full"
                 empty-class="flex h-full items-center justify-center text-muted-foreground italic"
-                :action-label="`View ${artwork.title} larger`"
-                opens-dialog
-                action-class="cursor-zoom-in"
+                :href="
+                    linkToArtwork ? artworkShow.url(artwork.slug) : undefined
+                "
+                :action-label="
+                    linkToArtwork
+                        ? `View ${artwork.title}`
+                        : `View ${artwork.title} larger`
+                "
+                :opens-dialog="!linkToArtwork"
+                :action-class="linkToArtwork ? '' : 'cursor-zoom-in'"
                 :on-action="onClickImage"
                 v-slot="{ image }"
             >

@@ -81,3 +81,21 @@ test('with no featured artwork at all the home page renders an empty hero and gr
             ->where('featuredArtworks', [])
         );
 });
+
+// #60: each Featured Art image links to artworkShow.url(artwork.slug).
+test('every featured grid artwork carries a slug that opens its artwork page', function () {
+    foreach (range(1, 3) as $i) {
+        heroArtwork(['created_on' => now()->subDays($i)]);
+    }
+    heroArtwork(['created_on' => now(), 'nsfw_flag' => true]);
+
+    $props = homeProps($this);
+    $items = json_decode((string) json_encode($props['featuredArtworks']), true);
+
+    expect($items)->toHaveCount(3);
+
+    foreach ($items as $item) {
+        expect($item['slug'] ?? null)->toBeString()->not->toBeEmpty();
+        $this->get(route('artwork.show', $item['slug']))->assertOk();
+    }
+});
