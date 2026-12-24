@@ -127,7 +127,7 @@ Personal artist/writer portfolio + admin CMS. Single-tenant, no public registrat
 | Media         | Spatie Media Library v11; originals on R2 private, WebP conversions on R2 public              |
 | Storage       | Cloudflare R2 via S3 driver (`r2_private`, `r2_public`, `media_private` disks)                |
 | Queue         | Laravel Horizon (Redis prod; `database` driver dev)                                           |
-| Routing types | Laravel Wayfinder — auto-generates typed TS in `resources/js/actions/` (do not edit manually) |
+| Routing types | Laravel Wayfinder — auto-generates typed TS in `resources/js/actions/`, `routes/` and `wayfinder/` on every Vite run (gitignored; do not edit manually) |
 | Markdown      | `league/commonmark` v2 via `App\Services\MarkdownRenderer` (XSS-stripped)                     |
 | Tests         | Pest 4 + pest-plugin-laravel 4                                                                |
 
