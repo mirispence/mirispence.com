@@ -1,7 +1,7 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../../wayfinder'
 /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
 export const index = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -16,7 +16,7 @@ index.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
 index.url = (options?: RouteQueryOptions) => {
@@ -25,7 +25,7 @@ index.url = (options?: RouteQueryOptions) => {
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
 index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -34,7 +34,7 @@ index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
 })
 /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
 index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -44,7 +44,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
     /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
     const indexForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -54,7 +54,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 
             /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
         indexForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -63,7 +63,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
         })
             /**
 * @see \App\Http\Controllers\Admin\MessageController::index
- * @see app/Http/Controllers/Admin/MessageController.php:17
+ * @see app/Http/Controllers/Admin/MessageController.php:15
  * @route '/admin/messages'
  */
         indexForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -79,7 +79,7 @@ index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
     index.form = indexForm
 /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
 export const show = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -94,7 +94,7 @@ show.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
 show.url = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -127,7 +127,7 @@ show.url = (args: { message: number | { id: number } } | [message: number | { id
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
 show.get = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -136,7 +136,7 @@ show.get = (args: { message: number | { id: number } } | [message: number | { id
 })
 /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
 show.head = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -146,7 +146,7 @@ show.head = (args: { message: number | { id: number } } | [message: number | { i
 
     /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
     const showForm = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -156,7 +156,7 @@ show.head = (args: { message: number | { id: number } } | [message: number | { i
 
             /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
         showForm.get = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -165,7 +165,7 @@ show.head = (args: { message: number | { id: number } } | [message: number | { i
         })
             /**
 * @see \App\Http\Controllers\Admin\MessageController::show
- * @see app/Http/Controllers/Admin/MessageController.php:28
+ * @see app/Http/Controllers/Admin/MessageController.php:26
  * @route '/admin/messages/{message}'
  */
         showForm.head = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -181,7 +181,7 @@ show.head = (args: { message: number | { id: number } } | [message: number | { i
     show.form = showForm
 /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
 export const update = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -196,7 +196,7 @@ update.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
 update.url = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -229,7 +229,7 @@ update.url = (args: { message: number | { id: number } } | [message: number | { 
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
 update.put = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'put'> => ({
@@ -238,7 +238,7 @@ update.put = (args: { message: number | { id: number } } | [message: number | { 
 })
 /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
 update.patch = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'patch'> => ({
@@ -248,7 +248,7 @@ update.patch = (args: { message: number | { id: number } } | [message: number | 
 
     /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
     const updateForm = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -263,7 +263,7 @@ update.patch = (args: { message: number | { id: number } } | [message: number | 
 
             /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
         updateForm.put = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -277,7 +277,7 @@ update.patch = (args: { message: number | { id: number } } | [message: number | 
         })
             /**
 * @see \App\Http\Controllers\Admin\MessageController::update
- * @see app/Http/Controllers/Admin/MessageController.php:39
+ * @see app/Http/Controllers/Admin/MessageController.php:37
  * @route '/admin/messages/{message}'
  */
         updateForm.patch = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -293,7 +293,7 @@ update.patch = (args: { message: number | { id: number } } | [message: number | 
     update.form = updateForm
 /**
 * @see \App\Http\Controllers\Admin\MessageController::destroy
- * @see app/Http/Controllers/Admin/MessageController.php:48
+ * @see app/Http/Controllers/Admin/MessageController.php:46
  * @route '/admin/messages/{message}'
  */
 export const destroy = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -308,7 +308,7 @@ destroy.definition = {
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::destroy
- * @see app/Http/Controllers/Admin/MessageController.php:48
+ * @see app/Http/Controllers/Admin/MessageController.php:46
  * @route '/admin/messages/{message}'
  */
 destroy.url = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions) => {
@@ -341,7 +341,7 @@ destroy.url = (args: { message: number | { id: number } } | [message: number | {
 
 /**
 * @see \App\Http\Controllers\Admin\MessageController::destroy
- * @see app/Http/Controllers/Admin/MessageController.php:48
+ * @see app/Http/Controllers/Admin/MessageController.php:46
  * @route '/admin/messages/{message}'
  */
 destroy.delete = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -351,7 +351,7 @@ destroy.delete = (args: { message: number | { id: number } } | [message: number 
 
     /**
 * @see \App\Http\Controllers\Admin\MessageController::destroy
- * @see app/Http/Controllers/Admin/MessageController.php:48
+ * @see app/Http/Controllers/Admin/MessageController.php:46
  * @route '/admin/messages/{message}'
  */
     const destroyForm = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -366,7 +366,7 @@ destroy.delete = (args: { message: number | { id: number } } | [message: number 
 
             /**
 * @see \App\Http\Controllers\Admin\MessageController::destroy
- * @see app/Http/Controllers/Admin/MessageController.php:48
+ * @see app/Http/Controllers/Admin/MessageController.php:46
  * @route '/admin/messages/{message}'
  */
         destroyForm.delete = (args: { message: number | { id: number } } | [message: number | { id: number } ] | number | { id: number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
